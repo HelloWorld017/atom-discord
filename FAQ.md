@@ -16,13 +16,13 @@
 # Known Errors
 
 * [There is no `apm` or `npm` command](#apm-npm-is-not-recognized)
-* [Doesn't show rich pressence](#not-showing)
+* [Doesn't show rich presence](#not-showing)
 
 
 ----
 
 # Playing Status
-## Changable Text
+## Changeable Text
 To change other texts like 'Editing a (name) file', follow this steps:
 
 1. **Open i18n file**
@@ -79,7 +79,7 @@ Names:
 ---
 
 # apm, npm is not recognized
-If you recieve the following error when installing atom-discord do the following:
+If you receive the following error when installing atom-discord do the following:
 ```
 'apm (or npm)' is not recognized as an internal or external command,
 operable program or batch file.
